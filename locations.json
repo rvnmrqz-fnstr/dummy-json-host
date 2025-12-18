@@ -1,0 +1,98 @@
+{
+  "message": [
+    {
+      "id": 521,
+      "name": "Sequim",
+      "address1": "114 S Sequim Ave",
+      "address2": "",
+      "city": "Sequim",
+      "state": "Wa",
+      "zip": "98382",
+      "latitude": 48.0794357,
+      "longitude": -123.1018486,
+      "distance": "6595.28",
+      "image_url": null,
+      "type": "branch",
+      "favorite_allowed": true,
+      "favorite": false,
+      "phones": [
+        {
+          "name": "office phone",
+          "number": "(360) 683-1988"
+        },
+        {
+          "name": "fax",
+          "number": "(360) 683-8901"
+        }
+      ],
+      "emails": [],
+      "location_features": [
+        {
+          "name": "drive_thru",
+          "location_feature_items": [
+            {
+              "name": "Th-F",
+              "value": "4:00am - 10:00am"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Port Townsend",
+      "address1": "734 Water St",
+      "address2": "",
+      "city": "Port Townsend",
+      "state": "Wa",
+      "zip": "98368",
+      "latitude": 48.1151513,
+      "longitude": -122.7553637,
+      "distance": "6608.06",
+      "image_url": null,
+      "type": "branch",
+      "favorite_allowed": true,
+      "favorite": false,
+      "phones": [
+        {
+          "name": "office phone",
+          "number": "(360) 385-1885"
+        },
+        {
+          "name": "fax",
+          "number": "(360) 385-3687"
+        }
+      ],
+      "emails": [],
+      "location_features": []
+    },
+    {
+      "id": 36525,
+      "name": "Test loc",
+      "address1": "123 chestnut street",
+      "address2": "",
+      "city": "charlotte",
+      "state": "nc",
+      "zip": "78702",
+      "latitude": 35.2215548,
+      "longitude": -80.840116,
+      "distance": "8711.19",
+      "image_url": null,
+      "type": "both",
+      "favorite_allowed": true,
+      "favorite": false,
+      "phones": [],
+      "emails": [],
+      "location_features": {
+        "name": "business_hours",
+        "location_feature_items": [
+          {
+            "name": "W-Sa",
+            "value": "02:00 - 03:00"
+          }
+        ]
+      }
+    }
+  ],
+  "code": "200"
+}
